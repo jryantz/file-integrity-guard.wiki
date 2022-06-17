@@ -1,1 +1,1 @@
-Welcome to the file-integrity-guard wiki!
+Welcome to the File Integrity Guard wiki!

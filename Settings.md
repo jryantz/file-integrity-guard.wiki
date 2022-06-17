@@ -1,0 +1,29 @@
+The settings file contains all of the configuration needed for running File Integrity Guard.  This documentation describes the various settings and how they are defined.
+
+## Basics
+
+The settings file is a Python module with variables that can be used throughout the project.
+
+## Defining Settings
+
+Each setting has a default value that can be overridden in the settings file.  All available settings are outlined below.
+
+### SECRET_KEY
+
+Default: ‘’ (Empty string)
+
+### DEBUG
+
+Default: False
+
+### GUARDED_DIRS
+
+Default: [] (Empty list)
+
+### ADMINS
+
+Default: [] (Empty list)
+
+### DEFAULT_FROM_EMAIL
+
+Default: ‘’ (Empty string)

@@ -8,6 +8,10 @@ The settings file is a Python module with variables that can be used throughout 
 
 Each setting has a default value that can be overridden in the settings file.  All available settings are outlined below.
 
+### BASE_DIR
+
+The base directory setting provides an absolute path to the root folder of the application. This directory can be used to generate relative paths for directories that should be guarded.
+
 ### SECRET_KEY
 
 Default: ‘’ (Empty string)

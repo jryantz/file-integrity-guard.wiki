@@ -20,6 +20,12 @@ Default: ‘’ (Empty string)
 
 Default: False
 
+### GUARDIAN_CACHE_FILENAME
+
+Default: '.guardian'
+
+The name of the local file that stores the file hashes.  This file should never be edited by the user.
+
 ### GUARDED_DIRS
 
 Default: [] (Empty list)
